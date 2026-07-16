@@ -1,0 +1,156 @@
+{
+    "profile":  {
+                    "name":  "Sheikh Muhammad Mehdi Raza",
+                    "shortName":  "Sheikh Muhammad Mehdi Raza",
+                    "role":  "Computer Science Student",
+                    "location":  "Lahore, Pakistan",
+                    "email":  "Mmr5072@gmail.com",
+                    "phone":  "+92 321 4838574",
+                    "github":  "https://github.com/mehdi1102",
+                    "linkedin":  "https://linkedin.com/in/mehdi112",
+                    "cgpa":  "3.65 / 4.00",
+                    "availability":  "Open to internships",
+                    "intro":  "I build scalable software solutions and AI-powered applications using modern technologies like Python, JavaScript, and machine learning frameworks. Exploring Agentic AI, multi-agent systems, and full-stack development to create intelligent and impactful products.",
+                    "summary":  "Computer Science undergraduate at COMSATS Lahore, currently in the fifth semester. I have built five complete applications with Python, Java, C++, and JavaScript, covering backend logic, database design, responsive interfaces, and testing."
+                },
+    "education":  [
+                      {
+                          "degree":  "BS Computer Science",
+                          "school":  "COMSATS University Lahore",
+                          "period": "2024 - 2028",
+                          "detail": "CGPA 3.65 / 4.00 - 5th Semester"
+                      },
+                      {
+                          "degree":  "A Levels",
+                          "school":  "Beaconhouse School System, Gulberg Campus",
+                          "period":  "Completed",
+                          "detail":  ""
+                      },
+                      {
+                          "degree":  "O Levels",
+                          "school":  "Beaconhouse School System, Garden Town Campus",
+                          "period":  "Completed",
+                          "detail":  ""
+                      }
+                  ],
+    "skills":  [
+                   {
+                       "category":  "Programming",
+                       "items":  [
+                                     "C++",
+                                     "Java",
+                                     "Python",
+                                     "JavaScript"
+                                 ]
+                   },
+                   {
+                       "category":  "AI \u0026 Machine Learning",
+                       "items":  [
+                                     "NLP intent parsing",
+                                     "Context-aware responses",
+                                     "Applied AI projects"
+                                 ]
+                   },
+                   {
+                       "category":  "Full-Stack",
+                       "items":  [
+                                     "HTML",
+                                     "CSS",
+                                     "Node.js",
+                                     "Express.js",
+                                     "Django",
+                                     "JSON"
+                                 ]
+                   },
+                   {
+                       "category":  "Data",
+                       "items":  [
+                                     "MySQL",
+                                     "SQLite",
+                                     "SQL Server"
+                                 ]
+                   },
+                   {
+                       "category":  "Security \u0026 Networks",
+                       "items":  [
+                                     "Wireshark",
+                                     "Cisco Packet Tracer",
+                                     "Role-based access control"
+                                 ]
+                   },
+                   {
+                       "category":  "Foundations",
+                       "items":  [
+                                     "Data Structures",
+                                     "Algorithms",
+                                     "Object-Oriented Programming",
+                                     "Git \u0026 GitHub"
+                                 ]
+                   }
+               ],
+    "projects":  [
+                     {
+                         "name":  "E-Commerce Platform",
+                         "type":  "Full-stack system",
+                         "description":  "A customer-facing storefront paired with a separate admin workspace for managing products, inventory, and orders. Role-based authentication separates customer and administrative access.",
+                         "outcome":  "Designed the SQLite schema behind the catalog, cart, and order-processing flow.",
+                         "technologies":  [
+                                              "Python",
+                                              "SQLite",
+                                              "RBAC"
+                                          ]
+                     },
+                     {
+                         "name":  "Reels Auto Caption Generator",
+                         "type": "Applied AI - Deployed on Render",
+                         "description":  "An AI caption generator that analyses video context and produces tone-matched captions for Instagram and TikTok reels through a simple upload flow.",
+                         "outcome":  "Built the Django content pipeline and deployed the complete application on Render.",
+                         "technologies":  [
+                                              "Python",
+                                              "Django",
+                                              "SQLite",
+                                              "AI"
+                                          ]
+                     },
+                     {
+                         "name":  "Social Media Application",
+                         "type":  "Interactive web application",
+                         "description":  "A social platform supporting posts, likes, comments, follows, user profiles, and structured interaction data.",
+                         "outcome":  "Implemented the browser interface and Express backend logic for core engagement flows.",
+                         "technologies":  [
+                                              "JavaScript",
+                                              "Node.js",
+                                              "Express.js",
+                                              "HTML/CSS"
+                                          ]
+                     },
+                     {
+                         "name":  "Hotel Management System",
+                         "type":  "Object-oriented application",
+                         "description":  "A team-built hotel system for room bookings, services, and availability, structured around reusable booking, room, and service modules.",
+                         "outcome":  "Applied inheritance, encapsulation, and polymorphism while collaborating through Git and GitHub.",
+                         "technologies":  [
+                                              "Java",
+                                              "OOP",
+                                              "Git"
+                                          ]
+                     },
+                     {
+                         "name":  "AI Chatbot",
+                         "type":  "Conversational AI",
+                         "description":  "A Python chatbot that understands natural-language queries through intent parsing and maintains context-aware response logic.",
+                         "outcome":  "Structured the implementation with reusable functions and data structures for iterative development.",
+                         "technologies":  [
+                                              "Python",
+                                              "NLP",
+                                              "Git"
+                                          ]
+                     }
+                 ],
+    "leadership":  {
+                       "role":  "Director of Sponsorship",
+                       "organization":  "College Annual Event",
+                       "year":  "2023",
+                       "description":  "Led corporate sponsor outreach through direct pitching and negotiation, then coordinated with the events team to meet financial and logistical goals."
+                   }
+}
